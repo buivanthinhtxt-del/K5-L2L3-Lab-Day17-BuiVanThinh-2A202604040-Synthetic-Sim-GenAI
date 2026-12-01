@@ -1,1 +1,475 @@
-<annotations><version>1.1</version><meta><task><name>Day17-ai-images</name></task></meta><image name="g1_01.png" width="1376" height="768" id="0"/><image name="g1_02.png" width="1376" height="768" id="1"/><image name="g1_03.png" width="1376" height="768" id="2"/><image name="g1_04.png" width="1376" height="768" id="3"/><image name="g1_05.png" width="1376" height="768" id="4"/><image name="g2_01.png" width="1376" height="768" id="5"/><image name="g2_02.png" width="1376" height="768" id="6"/><image name="g2_03.png" width="1376" height="768" id="7"/><image name="g2_04.png" width="1376" height="768" id="8"/><image name="g2_05.png" width="1376" height="768" id="9"/><image name="g3_01.png" width="1376" height="768" id="10"/><image name="g3_02.png" width="1376" height="768" id="11"/><image name="g3_03.png" width="1376" height="768" id="12"/><image name="g3_04.png" width="1376" height="768" id="13"/><image name="g3_05.png" width="1376" height="768" id="14"/><image name="g4_01.png" width="1376" height="768" id="15"/><image name="g4_02.png" width="1376" height="768" id="16"/><image name="g4_03.png" width="1376" height="768" id="17"/><image name="g4_04.png" width="1376" height="768" id="18"/><image name="g4_05.png" width="1376" height="768" id="19"/><image name="g5_01.png" width="1376" height="768" id="20"/><image name="g5_02.png" width="1376" height="768" id="21"/><image name="g5_03.png" width="1376" height="768" id="22"/><image name="g5_04.png" width="1376" height="768" id="23"/><image name="g5_05.png" width="1376" height="768" id="24"/></annotations>
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <task>
+      <name>Day17-ai-images</name>
+    </task>
+  </meta>
+  <image id="0" name="g1_01.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="733.94" ytl="152.24" xbr="1235.48" ybr="546.78" />
+    <box label="person" occluded="1" z_order="0" xtl="695.86" ytl="386.07" xbr="739.55" ybr="470.20" />
+    <box label="person" occluded="0" z_order="0" xtl="386.99" ytl="372.67" xbr="447.22" ybr="495.72" />
+    <box label="person" occluded="0" z_order="0" xtl="143.01" ytl="373.08" xbr="219.61" ybr="557.23" />
+    <box label="person" occluded="0" z_order="0" xtl="536.59" ytl="379.19" xbr="565.26" ybr="434.25" />
+  </image>
+  <image id="1" name="g1_02.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="326.45" ytl="205.59" xbr="624.73" ybr="474.14" />
+    <box label="person" occluded="1" z_order="0" xtl="574.64" ytl="338.90" xbr="618.60" ybr="478.73" />
+    <box label="person" occluded="0" z_order="0" xtl="1271.24" ytl="332.94" xbr="1375.81" ybr="580.61" />
+    <box label="person" occluded="0" z_order="0" xtl="910.46" ytl="338.26" xbr="964.68" ybr="441.31" />
+    <box label="car" occluded="0" z_order="0" xtl="821.71" ytl="316.53" xbr="914.04" ybr="410.73" />
+    <box label="person" occluded="1" z_order="0" xtl="666.36" ytl="344.64" xbr="690.15" ybr="383.16" />
+    <box label="person" occluded="0" z_order="0" xtl="0.00" ytl="410.30" xbr="48.90" ybr="475.61" />
+    <box label="person" occluded="1" z_order="0" xtl="309.30" ytl="347.40" xbr="329.37" ybr="427.28" />
+    <box label="person" occluded="0" z_order="0" xtl="71.58" ytl="346.69" xbr="142.45" ybr="544.33" />
+    <box label="person" occluded="0" z_order="0" xtl="624.71" ytl="343.08" xbr="650.76" ybr="398.84" />
+    <box label="car" occluded="1" z_order="0" xtl="714.65" ytl="338.38" xbr="767.36" ybr="388.51" />
+    <box label="car" occluded="1" z_order="0" xtl="676.84" ytl="327.82" xbr="711.98" ybr="371.78" />
+    <box label="car" occluded="1" z_order="0" xtl="714.52" ytl="338.15" xbr="767.30" ybr="388.07" />
+    <box label="bus" occluded="1" z_order="0" xtl="676.26" ytl="327.71" xbr="712.09" ybr="371.51" />
+  </image>
+  <image id="2" name="g1_03.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="738.66" ytl="79.12" xbr="1344.76" ybr="584.06" />
+    <box label="person" occluded="1" z_order="0" xtl="699.19" ytl="376.82" xbr="752.67" ybr="489.73" />
+    <box label="person" occluded="0" z_order="0" xtl="411.35" ytl="372.51" xbr="467.92" ybr="478.89" />
+    <box label="car" occluded="0" z_order="0" xtl="659.89" ytl="385.28" xbr="690.25" ybr="406.59" />
+    <box label="person" occluded="0" z_order="0" xtl="499.20" ytl="377.33" xbr="537.71" ybr="450.04" />
+    <box label="person" occluded="0" z_order="0" xtl="138.19" ytl="370.49" xbr="204.62" ybr="560.14" />
+    <box label="person" occluded="0" z_order="0" xtl="568.43" ytl="381.05" xbr="589.09" ybr="418.12" />
+    <box label="person" occluded="0" z_order="0" xtl="78.58" ytl="393.53" xbr="102.09" ybr="458.30" />
+  </image>
+  <image id="3" name="g1_04.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="441.16" ytl="193.40" xbr="932.55" ybr="542.26" />
+    <box label="person" occluded="0" z_order="0" xtl="1190.92" ytl="360.27" xbr="1313.51" ybr="603.12" />
+    <box label="person" occluded="0" z_order="0" xtl="1024.86" ytl="362.75" xbr="1110.70" ybr="513.47" />
+    <box label="person" occluded="0" z_order="0" xtl="227.90" ytl="377.01" xbr="262.13" ybr="481.58" />
+    <box label="person" occluded="1" z_order="0" xtl="111.47" ytl="373.62" xbr="157.73" ybr="559.18" />
+    <box label="person" occluded="0" z_order="0" xtl="288.89" ytl="377.29" xbr="347.33" ybr="519.54" />
+    <box label="person" occluded="1" z_order="0" xtl="1168.48" ytl="374.96" xbr="1207.18" ybr="487.04" />
+    <box label="person" occluded="1" z_order="0" xtl="1197.62" ytl="366.68" xbr="1223.02" ybr="454.98" />
+    <box label="person" occluded="1" z_order="0" xtl="1306.55" ytl="356.05" xbr="1340.47" ybr="425.19" />
+    <box label="person" occluded="1" z_order="0" xtl="669.79" ytl="393.80" xbr="741.57" ybr="597.43" />
+    <box label="person" occluded="0" z_order="0" xtl="930.78" ytl="372.49" xbr="966.99" ybr="454.68" />
+    <box label="person" occluded="0" z_order="0" xtl="0.00" ytl="380.77" xbr="24.74" ybr="510.45" />
+    <box label="person" occluded="1" z_order="0" xtl="327.62" ytl="378.40" xbr="360.85" ybr="501.73" />
+    <box label="person" occluded="0" z_order="0" xtl="63.71" ytl="364.42" xbr="129.21" ybr="584.24" />
+    <box label="person" occluded="0" z_order="0" xtl="33.76" ytl="380.01" xbr="60.13" ybr="442.01" />
+    <box label="person" occluded="0" z_order="0" xtl="262.70" ytl="377.90" xbr="284.62" ybr="458.54" />
+    <box label="person" occluded="0" z_order="0" xtl="172.01" ytl="385.45" xbr="205.46" ybr="493.23" />
+    <box label="person" occluded="1" z_order="0" xtl="1232.30" ytl="359.74" xbr="1263.25" ybr="444.46" />
+    <box label="person" occluded="1" z_order="0" xtl="1345.93" ytl="361.53" xbr="1375.62" ybr="435.77" />
+    <box label="person" occluded="1" z_order="0" xtl="1340.34" ytl="409.26" xbr="1375.63" ybr="523.13" />
+    <box label="person" occluded="1" z_order="0" xtl="285.03" ytl="369.50" xbr="307.99" ybr="424.93" />
+    <box label="person" occluded="1" z_order="0" xtl="1303.00" ytl="400.34" xbr="1350.24" ybr="521.80" />
+    <box label="person" occluded="1" z_order="0" xtl="139.60" ytl="382.99" xbr="161.66" ybr="429.58" />
+  </image>
+  <image id="4" name="g1_05.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="362.82" ytl="221.91" xbr="671.41" ybr="521.60" />
+    <box label="person" occluded="0" z_order="0" xtl="806.00" ytl="364.47" xbr="868.00" ybr="487.49" />
+    <box label="person" occluded="1" z_order="0" xtl="658.63" ytl="391.44" xbr="706.92" ybr="489.25" />
+    <box label="person" occluded="0" z_order="0" xtl="736.37" ytl="368.48" xbr="770.09" ybr="429.40" />
+    <box label="person" occluded="0" z_order="0" xtl="710.52" ytl="373.53" xbr="730.73" ybr="411.38" />
+    <box label="person" occluded="1" z_order="0" xtl="441.47" ytl="341.94" xbr="474.02" ybr="382.23" />
+    <box label="person" occluded="1" z_order="0" xtl="673.81" ytl="373.49" xbr="694.06" ybr="408.26" />
+  </image>
+  <image id="5" name="g2_01.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="228.73" ytl="220.72" xbr="506.94" ybr="403.96" />
+    <box label="car" occluded="0" z_order="0" xtl="447.36" ytl="308.67" xbr="623.28" ybr="436.55" />
+    <box label="person" occluded="0" z_order="0" xtl="706.48" ytl="291.04" xbr="808.10" ybr="532.77" />
+    <box label="person" occluded="1" z_order="0" xtl="776.96" ytl="307.80" xbr="846.48" ybr="520.83" />
+    <box label="person" occluded="0" z_order="0" xtl="933.92" ytl="319.87" xbr="969.54" ybr="381.70" />
+    <box label="person" occluded="1" z_order="0" xtl="866.57" ytl="320.87" xbr="894.47" ybr="372.86" />
+    <box label="car" occluded="1" z_order="0" xtl="886.29" ytl="327.36" xbr="921.18" ybr="364.30" />
+    <box label="car" occluded="1" z_order="0" xtl="602.78" ytl="318.73" xbr="652.61" ybr="352.54" />
+    <box label="person" occluded="0" z_order="0" xtl="74.22" ytl="304.11" xbr="125.28" ybr="382.01" />
+  </image>
+  <image id="6" name="g2_02.png" width="1376" height="768">
+    <box label="car" occluded="0" z_order="0" xtl="794.21" ytl="321.55" xbr="1076.87" ybr="523.91" />
+    <box label="person" occluded="0" z_order="0" xtl="427.63" ytl="282.60" xbr="603.74" ybr="605.05" />
+    <box label="car" occluded="0" z_order="0" xtl="674.96" ytl="329.89" xbr="739.52" ybr="387.45" />
+    <box label="person" occluded="1" z_order="0" xtl="589.04" ytl="330.93" xbr="623.49" ybr="407.32" />
+    <box label="person" occluded="1" z_order="0" xtl="779.45" ytl="319.78" xbr="800.09" ybr="382.81" />
+    <box label="person" occluded="1" z_order="0" xtl="928.73" ytl="342.47" xbr="973.42" ybr="389.15" />
+    <box label="person" occluded="1" z_order="0" xtl="793.56" ytl="325.57" xbr="819.49" ybr="370.15" />
+  </image>
+  <image id="7" name="g2_03.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="120.12" ytl="193.10" xbr="444.31" ybr="410.61" />
+    <box label="person" occluded="0" z_order="0" xtl="1124.55" ytl="261.60" xbr="1251.03" ybr="605.31" />
+    <box label="car" occluded="0" z_order="0" xtl="440.75" ytl="272.17" xbr="624.38" ybr="424.15" />
+    <box label="person" occluded="0" z_order="0" xtl="917.83" ytl="292.12" xbr="1013.29" ybr="576.13" />
+    <box label="person" occluded="0" z_order="0" xtl="776.46" ytl="294.48" xbr="828.62" ybr="381.02" />
+    <box label="person" occluded="1" z_order="0" xtl="854.90" ytl="290.98" xbr="940.60" ybr="560.93" />
+    <box label="person" occluded="0" z_order="0" xtl="1043.35" ytl="299.99" xbr="1108.69" ybr="404.77" />
+    <box label="person" occluded="0" z_order="0" xtl="643.57" ytl="293.68" xbr="665.40" ybr="335.15" />
+    <box label="person" occluded="0" z_order="0" xtl="749.27" ytl="295.00" xbr="771.86" ybr="332.91" />
+    <box label="car" occluded="1" z_order="0" xtl="685.76" ytl="297.78" xbr="717.76" ybr="327.17" />
+    <box label="person" occluded="1" z_order="0" xtl="707.08" ytl="295.25" xbr="739.48" ybr="351.37" />
+    <box label="person" occluded="1" z_order="0" xtl="844.88" ytl="299.36" xbr="877.74" ybr="357.34" />
+    <box label="person" occluded="0" z_order="0" xtl="38.64" ytl="313.77" xbr="80.54" ybr="392.06" />
+    <box label="person" occluded="1" z_order="0" xtl="1125.50" ytl="298.74" xbr="1148.88" ybr="341.56" />
+  </image>
+  <image id="8" name="g2_04.png" width="1376" height="768">
+    <box label="person" occluded="1" z_order="0" xtl="625.71" ytl="347.64" xbr="743.95" ybr="589.16" />
+    <box label="car" occluded="0" z_order="0" xtl="475.34" ytl="380.51" xbr="639.65" ybr="501.43" />
+    <box label="car" occluded="1" z_order="0" xtl="362.35" ytl="386.36" xbr="493.91" ybr="479.45" />
+    <box label="car" occluded="1" z_order="0" xtl="702.67" ytl="380.62" xbr="828.07" ybr="488.61" />
+    <box label="person" occluded="0" z_order="0" xtl="932.45" ytl="377.66" xbr="1005.15" ybr="494.54" />
+    <box label="person" occluded="1" z_order="0" xtl="1039.78" ytl="377.59" xbr="1123.47" ybr="483.47" />
+    <box label="person" occluded="0" z_order="0" xtl="856.23" ytl="378.34" xbr="917.09" ybr="488.90" />
+    <box label="person" occluded="1" z_order="0" xtl="984.31" ytl="381.73" xbr="1013.78" ybr="424.04" />
+    <box label="person" occluded="1" z_order="0" xtl="827.33" ytl="383.34" xbr="865.92" ybr="462.12" />
+    <box label="person" occluded="1" z_order="0" xtl="1002.86" ytl="382.06" xbr="1056.94" ybr="487.39" />
+    <box label="person" occluded="0" z_order="0" xtl="295.61" ytl="374.56" xbr="356.03" ybr="509.23" />
+    <box label="person" occluded="1" z_order="0" xtl="908.86" ytl="381.21" xbr="930.59" ybr="411.96" />
+    <box label="person" occluded="1" z_order="0" xtl="893.53" ytl="381.29" xbr="923.12" ybr="429.97" />
+    <box label="person" occluded="1" z_order="0" xtl="340.32" ytl="378.29" xbr="365.30" ybr="488.86" />
+    <box label="person" occluded="1" z_order="0" xtl="1002.45" ytl="383.09" xbr="1025.47" ybr="427.32" />
+    <box label="car" occluded="1" z_order="0" xtl="614.68" ytl="381.75" xbr="655.22" ybr="453.34" />
+    <box label="person" occluded="0" z_order="0" xtl="1223.81" ytl="363.55" xbr="1375.71" ybr="596.21" />
+    <box label="person" occluded="1" z_order="0" xtl="917.61" ytl="381.95" xbr="954.09" ybr="469.08" />
+    <box label="person" occluded="1" z_order="0" xtl="1108.01" ytl="381.08" xbr="1135.39" ybr="432.76" />
+    <box label="person" occluded="1" z_order="0" xtl="293.50" ytl="377.39" xbr="321.12" ybr="419.98" />
+    <box label="person" occluded="1" z_order="0" xtl="1121.12" ytl="381.96" xbr="1148.50" ybr="433.55" />
+  </image>
+  <image id="9" name="g2_05.png" width="1376" height="768">
+    <box label="bus" occluded="1" z_order="0" xtl="801.96" ytl="248.24" xbr="1119.34" ybr="482.68" />
+    <box label="person" occluded="1" z_order="0" xtl="789.78" ytl="340.76" xbr="906.65" ybr="645.83" />
+    <box label="person" occluded="1" z_order="0" xtl="715.22" ytl="358.90" xbr="804.21" ybr="636.18" />
+    <box label="car" occluded="0" z_order="0" xtl="192.74" ytl="388.47" xbr="430.77" ybr="526.74" />
+    <box label="person" occluded="0" z_order="0" xtl="613.74" ytl="377.44" xbr="663.84" ybr="478.01" />
+    <box label="car" occluded="0" z_order="0" xtl="483.75" ytl="390.55" xbr="568.54" ybr="454.44" />
+    <box label="person" occluded="0" z_order="0" xtl="1157.67" ytl="373.19" xbr="1192.80" ybr="500.09" />
+    <box label="person" occluded="0" z_order="0" xtl="103.15" ytl="379.77" xbr="162.34" ybr="469.67" />
+    <box label="person" occluded="1" z_order="0" xtl="649.42" ytl="381.20" xbr="671.87" ybr="456.37" />
+    <box label="person" occluded="0" z_order="0" xtl="1220.81" ytl="365.75" xbr="1258.21" ybr="500.40" />
+    <box label="person" occluded="1" z_order="0" xtl="1116.80" ytl="377.91" xbr="1148.80" ybr="484.96" />
+    <box label="person" occluded="1" z_order="0" xtl="146.30" ytl="382.70" xbr="177.11" ybr="444.24" />
+    <box label="person" occluded="1" z_order="0" xtl="1138.04" ytl="374.07" xbr="1166.49" ybr="487.78" />
+    <box label="person" occluded="1" z_order="0" xtl="1184.94" ytl="367.29" xbr="1220.40" ybr="486.16" />
+    <box label="person" occluded="1" z_order="0" xtl="844.93" ytl="380.14" xbr="901.02" ybr="503.27" />
+    <box label="person" occluded="0" z_order="0" xtl="687.14" ytl="386.07" xbr="714.23" ybr="452.37" />
+    <box label="person" occluded="1" z_order="0" xtl="417.15" ytl="387.74" xbr="446.87" ybr="457.52" />
+    <box label="person" occluded="1" z_order="0" xtl="1186.05" ytl="367.48" xbr="1214.15" ybr="400.47" />
+  </image>
+  <image id="10" name="g3_01.png" width="1376" height="768">
+    <box label="car" occluded="0" z_order="0" xtl="116.90" ytl="386.74" xbr="523.02" ybr="640.13" />
+    <box label="car" occluded="1" z_order="0" xtl="484.39" ytl="391.93" xbr="635.91" ybr="536.58" />
+    <box label="person" occluded="0" z_order="0" xtl="838.78" ytl="388.32" xbr="901.50" ybr="546.38" />
+    <box label="person" occluded="0" z_order="0" xtl="770.14" ytl="387.07" xbr="833.66" ybr="540.92" />
+    <box label="person" occluded="0" z_order="0" xtl="636.29" ytl="378.76" xbr="733.65" ybr="570.77" />
+  </image>
+  <image id="11" name="g3_02.png" width="1376" height="768">
+    <box label="car" occluded="0" z_order="0" xtl="911.55" ytl="379.33" xbr="1367.11" ybr="681.28" />
+    <box label="person" occluded="1" z_order="0" xtl="835.98" ytl="353.53" xbr="957.15" ybr="653.77" />
+    <box label="car" occluded="1" z_order="0" xtl="753.29" ytl="332.73" xbr="1034.74" ybr="557.36" />
+    <box label="person" occluded="0" z_order="0" xtl="488.81" ytl="375.79" xbr="541.30" ybr="516.41" />
+    <box label="person" occluded="1" z_order="0" xtl="528.80" ytl="375.49" xbr="568.37" ybr="501.90" />
+    <box label="person" occluded="0" z_order="0" xtl="623.58" ytl="352.54" xbr="734.81" ybr="568.01" />
+    <box label="car" occluded="1" z_order="0" xtl="711.27" ytl="374.11" xbr="789.05" ybr="480.67" />
+    <box label="person" occluded="0" z_order="0" xtl="74.87" ytl="379.11" xbr="125.85" ybr="512.76" />
+    <box label="person" occluded="0" z_order="0" xtl="248.18" ytl="381.90" xbr="291.29" ybr="442.56" />
+    <box label="person" occluded="0" z_order="0" xtl="15.86" ytl="384.91" xbr="56.44" ybr="473.52" />
+    <box label="person" occluded="1" z_order="0" xtl="622.22" ytl="376.42" xbr="643.96" ybr="402.63" />
+    <box label="car" occluded="1" z_order="0" xtl="690.04" ytl="369.16" xbr="739.64" ybr="400.34" />
+    <box label="person" occluded="0" z_order="0" xtl="417.92" ytl="386.88" xbr="456.00" ybr="438.91" />
+  </image>
+  <image id="12" name="g3_03.png" width="1376" height="768">
+    <box label="car" occluded="0" z_order="0" xtl="25.57" ytl="346.02" xbr="453.52" ybr="638.78" />
+    <box label="person" occluded="1" z_order="0" xtl="1056.22" ytl="360.17" xbr="1160.30" ybr="657.79" />
+    <box label="person" occluded="1" z_order="0" xtl="439.65" ytl="367.80" xbr="511.68" ybr="566.66" />
+    <box label="car" occluded="1" z_order="0" xtl="473.50" ytl="389.82" xbr="621.93" ybr="530.22" />
+    <box label="person" occluded="0" z_order="0" xtl="688.88" ytl="373.50" xbr="754.13" ybr="503.08" />
+    <box label="car" occluded="1" z_order="0" xtl="865.12" ytl="361.42" xbr="1174.91" ybr="583.53" />
+    <box label="person" occluded="1" z_order="0" xtl="1155.45" ytl="366.67" xbr="1255.80" ybr="651.38" />
+    <box label="person" occluded="0" z_order="0" xtl="642.89" ytl="387.81" xbr="678.70" ybr="449.19" />
+    <box label="car" occluded="1" z_order="0" xtl="736.12" ytl="386.46" xbr="766.27" ybr="411.22" />
+  </image>
+  <image id="13" name="g3_04.png" width="1376" height="768">
+    <box label="car" occluded="1" z_order="0" xtl="837.91" ytl="429.11" xbr="1034.92" ybr="586.60" />
+    <box label="car" occluded="0" z_order="0" xtl="956.61" ytl="406.51" xbr="1375.67" ybr="698.32" />
+    <box label="car" occluded="0" z_order="0" xtl="0.48" ytl="434.76" xbr="406.95" ybr="710.94" />
+    <box label="person" occluded="1" z_order="0" xtl="515.77" ytl="425.71" xbr="583.39" ybr="599.51" />
+    <box label="person" occluded="1" z_order="0" xtl="364.37" ytl="420.95" xbr="437.37" ybr="620.21" />
+    <box label="person" occluded="1" z_order="0" xtl="751.45" ytl="415.65" xbr="822.29" ybr="552.37" />
+    <box label="person" occluded="1" z_order="0" xtl="569.26" ytl="422.28" xbr="615.16" ybr="566.33" />
+    <box label="car" occluded="1" z_order="0" xtl="803.50" ytl="422.00" xbr="892.43" ybr="506.43" />
+    <box label="car" occluded="1" z_order="0" xtl="398.67" ytl="430.67" xbr="538.32" ybr="579.35" />
+    <box label="person" occluded="1" z_order="0" xtl="724.53" ytl="418.53" xbr="761.88" ybr="483.17" />
+    <box label="person" occluded="1" z_order="0" xtl="607.26" ytl="427.85" xbr="642.08" ybr="535.49" />
+    <box label="person" occluded="0" z_order="0" xtl="651.68" ytl="417.82" xbr="717.40" ybr="543.26" />
+    <box label="car" occluded="1" z_order="0" xtl="588.94" ytl="418.53" xbr="657.91" ybr="494.76" />
+    <box label="car" occluded="1" z_order="0" xtl="646.94" ytl="423.47" xbr="670.11" ybr="457.19" />
+    <box label="car" occluded="1" z_order="0" xtl="796.22" ytl="420.76" xbr="830.84" ybr="442.42" />
+  </image>
+  <image id="14" name="g3_05.png" width="1376" height="768">
+    <box label="car" occluded="1" z_order="0" xtl="878.72" ytl="388.63" xbr="1179.88" ybr="620.00" />
+    <box label="car" occluded="1" z_order="0" xtl="808.21" ytl="389.67" xbr="956.33" ybr="529.07" />
+    <box label="person" occluded="0" z_order="0" xtl="209.24" ytl="378.63" xbr="298.98" ybr="613.32" />
+    <box label="person" occluded="0" z_order="0" xtl="718.04" ytl="376.86" xbr="791.42" ybr="519.46" />
+    <box label="car" occluded="0" z_order="0" xtl="1037.18" ytl="390.75" xbr="1375.53" ybr="660.21" />
+    <box label="person" occluded="0" z_order="0" xtl="385.92" ytl="386.27" xbr="449.25" ybr="567.57" />
+    <box label="person" occluded="0" z_order="0" xtl="298.44" ytl="374.82" xbr="345.89" ybr="497.48" />
+    <box label="person" occluded="0" z_order="0" xtl="502.84" ytl="390.46" xbr="555.01" ybr="530.38" />
+    <box label="person" occluded="1" z_order="0" xtl="261.95" ytl="384.59" xbr="302.45" ybr="500.85" />
+    <box label="person" occluded="0" z_order="0" xtl="77.28" ytl="419.76" xbr="119.54" ybr="542.30" />
+    <box label="person" occluded="0" z_order="0" xtl="572.40" ytl="376.91" xbr="648.10" ybr="525.00" />
+    <box label="person" occluded="1" z_order="0" xtl="689.14" ytl="382.77" xbr="732.43" ybr="476.76" />
+    <box label="person" occluded="1" z_order="0" xtl="640.38" ytl="385.77" xbr="670.64" ybr="457.21" />
+    <box label="person" occluded="1" z_order="0" xtl="1173.15" ytl="413.61" xbr="1196.68" ybr="448.42" />
+    <box label="person" occluded="1" z_order="0" xtl="678.45" ytl="385.10" xbr="701.95" ybr="421.38" />
+    <box label="person" occluded="1" z_order="0" xtl="17.38" ytl="437.57" xbr="74.89" ybr="550.73" />
+    <box label="person" occluded="1" z_order="0" xtl="431.21" ytl="398.70" xbr="460.70" ybr="460.73" />
+    <box label="person" occluded="1" z_order="0" xtl="785.09" ytl="387.39" xbr="815.41" ybr="444.22" />
+    <box label="person" occluded="1" z_order="0" xtl="38.57" ytl="413.61" xbr="81.29" ybr="523.86" />
+    <box label="person" occluded="1" z_order="0" xtl="762.13" ytl="383.68" xbr="800.98" ybr="477.16" />
+    <box label="person" occluded="1" z_order="0" xtl="558.24" ytl="387.41" xbr="593.65" ybr="436.23" />
+    <box label="person" occluded="0" z_order="0" xtl="1.53" ytl="477.39" xbr="80.34" ybr="657.25" />
+    <box label="person" occluded="1" z_order="0" xtl="0.08" ytl="467.72" xbr="25.26" ybr="542.94" />
+    <box label="person" occluded="0" z_order="0" xtl="471.14" ytl="396.44" xbr="493.81" ybr="431.03" />
+    <box label="person" occluded="1" z_order="0" xtl="718.90" ytl="382.33" xbr="739.51" ybr="409.07" />
+  </image>
+  <image id="15" name="g4_01.png" width="1376" height="768">
+    <box label="car" occluded="0" z_order="0" xtl="677.23" ytl="361.19" xbr="837.14" ybr="502.01" />
+    <box label="person" occluded="0" z_order="0" xtl="959.29" ytl="358.53" xbr="1020.59" ybr="523.06" />
+    <box label="bus" occluded="1" z_order="0" xtl="702.42" ytl="253.03" xbr="859.33" ybr="424.60" />
+  </image>
+  <image id="16" name="g4_02.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="469.28" ytl="254.90" xbr="666.25" ybr="440.10" />
+    <box label="person" occluded="0" z_order="0" xtl="237.90" ytl="346.09" xbr="317.04" ybr="554.27" />
+    <box label="car" occluded="0" z_order="0" xtl="703.45" ytl="356.70" xbr="877.24" ybr="497.35" />
+    <box label="person" occluded="1" z_order="0" xtl="572.06" ytl="321.67" xbr="605.71" ybr="355.58" />
+  </image>
+  <image id="17" name="g4_03.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="813.81" ytl="288.91" xbr="1080.41" ybr="493.35" />
+    <box label="car" occluded="0" z_order="0" xtl="624.35" ytl="392.99" xbr="663.63" ybr="423.68" />
+    <box label="person" occluded="0" z_order="0" xtl="1230.05" ytl="364.90" xbr="1300.42" ybr="529.01" />
+    <box label="car" occluded="0" z_order="0" xtl="686.99" ytl="394.60" xbr="726.68" ybr="423.67" />
+  </image>
+  <image id="18" name="g4_04.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="443.37" ytl="346.09" xbr="611.01" ybr="507.71" />
+    <box label="person" occluded="0" z_order="0" xtl="943.66" ytl="414.00" xbr="1027.87" ybr="581.90" />
+    <box label="car" occluded="0" z_order="0" xtl="625.67" ytl="420.78" xbr="748.34" ybr="529.31" />
+    <box label="car" occluded="0" z_order="0" xtl="758.53" ytl="423.86" xbr="846.95" ybr="493.83" />
+    <box label="person" occluded="1" z_order="0" xtl="1030.60" ytl="418.75" xbr="1103.44" ybr="564.44" />
+    <box label="person" occluded="1" z_order="0" xtl="1079.05" ytl="407.07" xbr="1122.03" ybr="553.39" />
+    <box label="person" occluded="1" z_order="0" xtl="1005.50" ytl="410.86" xbr="1047.19" ybr="556.35" />
+    <box label="person" occluded="0" z_order="0" xtl="902.16" ytl="420.93" xbr="940.04" ybr="492.93" />
+    <box label="car" occluded="1" z_order="0" xtl="737.80" ytl="423.57" xbr="775.79" ybr="462.60" />
+    <box label="car" occluded="1" z_order="0" xtl="609.12" ytl="424.53" xbr="639.29" ybr="463.48" />
+    <box label="person" occluded="0" z_order="0" xtl="364.63" ytl="420.84" xbr="401.33" ybr="506.51" />
+    <box label="person" occluded="0" z_order="0" xtl="863.52" ytl="423.07" xbr="892.68" ybr="477.66" />
+    <box label="person" occluded="0" z_order="0" xtl="330.12" ytl="427.80" xbr="357.88" ybr="497.71" />
+    <box label="person" occluded="0" z_order="0" xtl="414.16" ytl="427.37" xbr="441.73" ybr="479.30" />
+    <box label="person" occluded="0" z_order="0" xtl="282.09" ytl="422.71" xbr="323.24" ybr="507.52" />
+    <box label="person" occluded="1" z_order="0" xtl="838.50" ytl="424.14" xbr="860.35" ybr="472.66" />
+  </image>
+  <image id="19" name="g4_05.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="491.34" ytl="290.06" xbr="663.97" ybr="465.93" />
+    <box label="car" occluded="1" z_order="0" xtl="969.71" ytl="392.90" xbr="1130.32" ybr="520.56" />
+    <box label="person" occluded="0" z_order="0" xtl="1285.46" ytl="370.74" xbr="1375.75" ybr="598.38" />
+    <box label="person" occluded="1" z_order="0" xtl="1087.48" ytl="369.18" xbr="1183.47" ybr="537.23" />
+    <box label="car" occluded="0" z_order="0" xtl="682.32" ytl="371.50" xbr="805.03" ybr="476.66" />
+    <box label="person" occluded="0" z_order="0" xtl="123.34" ytl="379.43" xbr="163.96" ybr="501.70" />
+    <box label="person" occluded="1" z_order="0" xtl="906.63" ytl="365.76" xbr="974.63" ybr="493.91" />
+    <box label="person" occluded="0" z_order="0" xtl="328.21" ytl="377.87" xbr="375.47" ybr="462.49" />
+    <box label="person" occluded="1" z_order="0" xtl="395.29" ytl="380.76" xbr="434.26" ybr="463.50" />
+    <box label="person" occluded="1" z_order="0" xtl="363.84" ytl="378.99" xbr="385.66" ybr="452.12" />
+    <box label="car" occluded="1" z_order="0" xtl="660.46" ytl="373.50" xbr="683.06" ybr="424.30" />
+    <box label="person" occluded="1" z_order="0" xtl="428.05" ytl="379.40" xbr="453.60" ybr="455.14" />
+    <box label="car" occluded="1" z_order="0" xtl="855.96" ytl="374.77" xbr="993.11" ybr="472.44" />
+    <box label="car" occluded="1" z_order="0" xtl="804.38" ytl="368.78" xbr="888.95" ybr="431.49" />
+    <box label="person" occluded="1" z_order="0" xtl="816.40" ytl="372.51" xbr="854.35" ybr="445.95" />
+    <box label="person" occluded="1" z_order="0" xtl="472.00" ytl="380.59" xbr="495.60" ybr="409.44" />
+    <box label="person" occluded="0" z_order="0" xtl="0.22" ytl="380.19" xbr="51.50" ybr="472.65" />
+    <box label="car" occluded="1" z_order="0" xtl="678.87" ytl="371.62" xbr="700.51" ybr="398.71" />
+    <box label="car" occluded="1" z_order="0" xtl="792.23" ytl="369.52" xbr="819.44" ybr="405.43" />
+    <box label="person" occluded="0" z_order="0" xtl="1028.48" ytl="369.90" xbr="1057.49" ybr="394.49" />
+  </image>
+  <image id="20" name="g5_01.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="1033.58" ytl="271.09" xbr="1375.11" ybr="450.32" />
+    <box label="car" occluded="0" z_order="0" xtl="541.71" ytl="364.84" xbr="686.09" ybr="477.94" />
+    <box label="person" occluded="1" z_order="0" xtl="1153.69" ytl="412.84" xbr="1287.12" ybr="652.45" />
+    <box label="car" occluded="0" z_order="0" xtl="741.11" ytl="359.06" xbr="879.06" ybr="478.82" />
+    <box label="person" occluded="1" z_order="0" xtl="80.82" ytl="394.08" xbr="212.57" ybr="642.08" />
+    <box label="person" occluded="0" z_order="0" xtl="952.00" ytl="405.62" xbr="1090.58" ybr="655.32" />
+    <box label="person" occluded="1" z_order="0" xtl="330.03" ytl="382.65" xbr="428.33" ybr="569.30" />
+    <box label="person" occluded="0" z_order="0" xtl="194.71" ytl="409.70" xbr="344.66" ybr="660.19" />
+    <box label="car" occluded="1" z_order="0" xtl="666.63" ytl="345.04" xbr="734.87" ybr="408.79" />
+    <box label="person" occluded="1" z_order="0" xtl="58.55" ytl="370.01" xbr="104.98" ybr="468.39" />
+    <box label="person" occluded="1" z_order="0" xtl="291.17" ytl="405.05" xbr="357.49" ybr="626.18" />
+    <box label="person" occluded="1" z_order="0" xtl="182.89" ytl="390.46" xbr="243.52" ybr="516.36" />
+    <box label="person" occluded="1" z_order="0" xtl="1156.47" ytl="375.74" xbr="1217.06" ybr="492.47" />
+    <box label="person" occluded="0" z_order="0" xtl="1311.73" ytl="455.97" xbr="1375.61" ybr="635.83" />
+    <box label="person" occluded="1" z_order="0" xtl="1293.82" ytl="394.86" xbr="1375.60" ybr="497.88" />
+    <box label="person" occluded="0" z_order="0" xtl="454.11" ytl="364.51" xbr="500.67" ybr="453.38" />
+    <box label="person" occluded="1" z_order="0" xtl="947.75" ytl="360.55" xbr="982.01" ybr="428.35" />
+    <box label="person" occluded="1" z_order="0" xtl="684.13" ytl="355.01" xbr="718.13" ybr="422.28" />
+    <box label="person" occluded="1" z_order="0" xtl="1244.22" ytl="369.53" xbr="1283.01" ybr="453.79" />
+    <box label="person" occluded="1" z_order="0" xtl="284.03" ytl="363.63" xbr="315.72" ybr="413.19" />
+    <box label="person" occluded="1" z_order="0" xtl="1209.68" ytl="373.94" xbr="1240.95" ybr="421.62" />
+    <box label="person" occluded="1" z_order="0" xtl="371.98" ytl="378.91" xbr="426.24" ybr="523.23" />
+    <box label="person" occluded="1" z_order="0" xtl="1304.53" ytl="381.05" xbr="1362.41" ybr="456.95" />
+    <box label="person" occluded="0" z_order="0" xtl="893.93" ytl="355.72" xbr="925.07" ybr="429.69" />
+    <box label="person" occluded="1" z_order="0" xtl="1284.05" ytl="375.19" xbr="1338.78" ybr="425.81" />
+    <box label="person" occluded="1" z_order="0" xtl="871.97" ytl="351.13" xbr="893.55" ybr="399.80" />
+    <box label="person" occluded="1" z_order="0" xtl="133.14" ytl="362.85" xbr="163.91" ybr="415.23" />
+    <box label="person" occluded="1" z_order="0" xtl="492.07" ytl="358.23" xbr="522.49" ybr="430.10" />
+    <box label="person" occluded="1" z_order="0" xtl="324.59" ytl="368.12" xbr="352.92" ybr="426.54" />
+    <box label="person" occluded="1" z_order="0" xtl="225.26" ytl="364.82" xbr="258.53" ybr="432.31" />
+    <box label="person" occluded="1" z_order="0" xtl="40.55" ytl="361.51" xbr="65.37" ybr="423.95" />
+    <box label="person" occluded="1" z_order="0" xtl="110.37" ytl="360.75" xbr="137.49" ybr="402.63" />
+    <box label="person" occluded="1" z_order="0" xtl="436.59" ytl="359.89" xbr="457.71" ybr="422.31" />
+  </image>
+  <image id="21" name="g5_02.png" width="1376" height="768">
+    <box label="car" occluded="1" z_order="0" xtl="1089.22" ytl="350.97" xbr="1236.90" ybr="443.99" />
+    <box label="bus" occluded="0" z_order="0" xtl="622.09" ytl="266.45" xbr="748.29" ybr="420.87" />
+    <box label="person" occluded="1" z_order="0" xtl="980.33" ytl="384.21" xbr="1053.21" ybr="517.05" />
+    <box label="person" occluded="1" z_order="0" xtl="1135.12" ytl="438.58" xbr="1245.00" ybr="630.43" />
+    <box label="car" occluded="1" z_order="0" xtl="484.16" ytl="334.95" xbr="590.92" ybr="421.39" />
+    <box label="car" occluded="1" z_order="0" xtl="962.08" ytl="335.62" xbr="1076.22" ybr="407.91" />
+    <box label="person" occluded="1" z_order="0" xtl="928.93" ytl="373.48" xbr="990.96" ybr="498.57" />
+    <box label="person" occluded="1" z_order="0" xtl="1059.81" ytl="366.56" xbr="1100.91" ybr="494.02" />
+    <box label="person" occluded="0" z_order="0" xtl="410.96" ytl="414.88" xbr="511.13" ybr="607.45" />
+    <box label="person" occluded="1" z_order="0" xtl="1099.85" ytl="421.03" xbr="1199.43" ybr="620.52" />
+    <box label="person" occluded="1" z_order="0" xtl="886.99" ytl="380.83" xbr="923.08" ybr="495.84" />
+    <box label="car" occluded="0" z_order="0" xtl="1279.56" ytl="386.58" xbr="1375.70" ybr="503.91" />
+    <box label="person" occluded="0" z_order="0" xtl="852.60" ytl="375.51" xbr="894.98" ybr="512.92" />
+    <box label="person" occluded="0" z_order="0" xtl="140.90" ytl="403.76" xbr="211.71" ybr="564.28" />
+    <box label="person" occluded="0" z_order="0" xtl="260.46" ytl="404.89" xbr="361.34" ybr="583.43" />
+    <box label="car" occluded="1" z_order="0" xtl="373.48" ytl="336.07" xbr="475.45" ybr="405.67" />
+    <box label="car" occluded="1" z_order="0" xtl="543.72" ytl="321.65" xbr="611.12" ybr="389.65" />
+    <box label="car" occluded="1" z_order="0" xtl="920.79" ytl="320.68" xbr="982.29" ybr="372.40" />
+    <box label="person" occluded="1" z_order="0" xtl="813.76" ytl="377.96" xbr="858.08" ybr="497.16" />
+    <box label="person" occluded="0" z_order="0" xtl="0.03" ytl="409.06" xbr="65.13" ybr="528.29" />
+    <box label="person" occluded="1" z_order="0" xtl="807.31" ytl="362.79" xbr="843.93" ybr="485.28" />
+    <box label="person" occluded="1" z_order="0" xtl="970.44" ytl="371.31" xbr="997.97" ybr="492.47" />
+    <box label="person" occluded="1" z_order="0" xtl="513.34" ytl="360.61" xbr="564.03" ybr="446.77" />
+    <box label="person" occluded="1" z_order="0" xtl="407.89" ytl="361.32" xbr="455.25" ybr="452.53" />
+    <box label="car" occluded="1" z_order="0" xtl="1053.57" ytl="308.37" xbr="1116.45" ybr="359.84" />
+    <box label="car" occluded="1" z_order="0" xtl="1122.93" ytl="325.65" xbr="1255.46" ybr="387.18" />
+    <box label="person" occluded="1" z_order="0" xtl="321.77" ytl="343.29" xbr="359.76" ybr="419.82" />
+    <box label="person" occluded="1" z_order="0" xtl="230.87" ytl="358.62" xbr="283.25" ybr="443.78" />
+    <box label="car" occluded="1" z_order="0" xtl="504.61" ytl="307.86" xbr="551.06" ybr="337.70" />
+    <box label="car" occluded="1" z_order="0" xtl="1001.82" ytl="319.05" xbr="1094.29" ybr="370.50" />
+    <box label="person" occluded="0" z_order="0" xtl="1279.07" ytl="338.70" xbr="1314.52" ybr="387.33" />
+    <box label="person" occluded="1" z_order="0" xtl="0.04" ytl="367.07" xbr="21.42" ybr="417.90" />
+    <box label="person" occluded="1" z_order="0" xtl="462.92" ytl="397.95" xbr="522.99" ybr="585.25" />
+    <box label="person" occluded="0" z_order="0" xtl="75.59" ytl="365.43" xbr="118.39" ybr="450.70" />
+    <box label="car" occluded="1" z_order="0" xtl="579.81" ytl="306.27" xbr="626.45" ybr="364.58" />
+    <box label="person" occluded="1" z_order="0" xtl="217.99" ytl="343.13" xbr="241.00" ybr="375.91" />
+    <box label="person" occluded="1" z_order="0" xtl="475.86" ytl="328.89" xbr="497.43" ybr="354.27" />
+    <box label="person" occluded="1" z_order="0" xtl="701.16" ytl="328.45" xbr="728.17" ybr="352.36" />
+    <box label="person" occluded="1" z_order="0" xtl="316.82" ytl="396.20" xbr="369.54" ybr="556.87" />
+    <box label="car" occluded="1" z_order="0" xtl="463.30" ytl="318.75" xbr="520.46" ybr="346.60" />
+    <box label="person" occluded="1" z_order="0" xtl="187.94" ytl="351.34" xbr="229.77" ybr="438.53" />
+    <box label="car" occluded="0" z_order="0" xtl="422.40" ytl="301.08" xbr="475.71" ybr="331.79" />
+    <box label="person" occluded="1" z_order="0" xtl="369.02" ytl="356.67" xbr="408.69" ybr="395.98" />
+    <box label="person" occluded="1" z_order="0" xtl="904.87" ytl="362.93" xbr="933.90" ybr="455.44" />
+    <box label="person" occluded="1" z_order="0" xtl="274.17" ytl="373.70" xbr="322.55" ybr="441.06" />
+    <box label="person" occluded="1" z_order="0" xtl="358.90" ytl="356.55" xbr="409.11" ybr="440.84" />
+    <box label="person" occluded="1" z_order="0" xtl="129.36" ytl="367.72" xbr="180.46" ybr="430.72" />
+    <box label="car" occluded="1" z_order="0" xtl="526.01" ytl="295.86" xbr="560.90" ybr="322.37" />
+  </image>
+  <image id="22" name="g5_03.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="350.20" ytl="305.94" xbr="584.93" ybr="501.03" />
+    <box label="car" occluded="0" z_order="0" xtl="866.00" ytl="407.95" xbr="997.67" ybr="505.95" />
+    <box label="car" occluded="0" z_order="0" xtl="652.78" ytl="404.83" xbr="769.91" ybr="513.99" />
+    <box label="person" occluded="0" z_order="0" xtl="1237.21" ytl="408.02" xbr="1300.86" ybr="580.18" />
+    <box label="person" occluded="0" z_order="0" xtl="1073.26" ytl="409.01" xbr="1121.25" ybr="535.06" />
+    <box label="person" occluded="0" z_order="0" xtl="0.17" ytl="418.11" xbr="60.04" ybr="594.03" />
+    <box label="person" occluded="0" z_order="0" xtl="223.29" ytl="404.49" xbr="345.63" ybr="621.76" />
+    <box label="person" occluded="0" z_order="0" xtl="813.66" ytl="393.78" xbr="872.57" ybr="534.72" />
+    <box label="person" occluded="0" z_order="0" xtl="1174.81" ytl="404.58" xbr="1239.45" ybr="551.97" />
+    <box label="person" occluded="1" z_order="0" xtl="138.73" ytl="410.03" xbr="199.87" ybr="592.07" />
+    <box label="person" occluded="0" z_order="0" xtl="1044.18" ytl="403.10" xbr="1072.97" ybr="479.70" />
+    <box label="person" occluded="0" z_order="0" xtl="69.20" ytl="413.29" xbr="163.33" ybr="635.45" />
+    <box label="person" occluded="1" z_order="0" xtl="1109.00" ytl="407.00" xbr="1144.46" ybr="489.96" />
+    <box label="person" occluded="0" z_order="0" xtl="770.08" ytl="397.86" xbr="802.17" ybr="458.32" />
+    <box label="person" occluded="1" z_order="0" xtl="1153.04" ytl="407.09" xbr="1182.32" ybr="491.41" />
+    <box label="person" occluded="1" z_order="0" xtl="568.43" ytl="400.30" xbr="612.91" ybr="491.95" />
+    <box label="person" occluded="1" z_order="0" xtl="47.51" ytl="411.32" xbr="98.52" ybr="500.08" />
+    <box label="person" occluded="1" z_order="0" xtl="209.21" ytl="410.75" xbr="261.70" ybr="489.78" />
+    <box label="person" occluded="1" z_order="0" xtl="1284.97" ytl="403.01" xbr="1325.01" ybr="470.91" />
+    <box label="person" occluded="1" z_order="0" xtl="804.98" ytl="396.97" xbr="838.98" ybr="456.69" />
+    <box label="person" occluded="1" z_order="0" xtl="798.48" ytl="396.34" xbr="819.08" ybr="454.70" />
+    <box label="person" occluded="1" z_order="0" xtl="1221.39" ytl="407.19" xbr="1255.66" ybr="450.70" />
+    <box label="person" occluded="1" z_order="0" xtl="1070.28" ytl="405.26" xbr="1091.03" ybr="442.99" />
+    <box label="car" occluded="1" z_order="0" xtl="183.53" ytl="403.44" xbr="276.44" ybr="455.03" />
+    <box label="person" occluded="1" z_order="0" xtl="608.47" ytl="398.59" xbr="634.60" ybr="427.01" />
+    <box label="person" occluded="1" z_order="0" xtl="314.75" ytl="405.98" xbr="338.43" ybr="448.12" />
+    <box label="person" occluded="1" z_order="0" xtl="607.39" ytl="398.19" xbr="635.38" ybr="461.66" />
+    <box label="person" occluded="1" z_order="0" xtl="630.32" ytl="395.04" xbr="653.38" ybr="444.42" />
+  </image>
+  <image id="23" name="g5_04.png" width="1376" height="768">
+    <box label="car" occluded="1" z_order="0" xtl="894.83" ytl="408.13" xbr="1179.25" ybr="586.90" />
+    <box label="bus" occluded="1" z_order="0" xtl="780.80" ytl="339.20" xbr="970.96" ybr="478.32" />
+    <box label="person" occluded="1" z_order="0" xtl="1025.66" ytl="436.14" xbr="1165.49" ybr="659.09" />
+    <box label="person" occluded="1" z_order="0" xtl="757.49" ytl="421.40" xbr="820.70" ybr="560.99" />
+    <box label="person" occluded="1" z_order="0" xtl="1160.73" ytl="434.51" xbr="1270.89" ybr="627.55" />
+    <box label="person" occluded="1" z_order="0" xtl="690.29" ytl="417.43" xbr="767.09" ybr="556.48" />
+    <box label="person" occluded="1" z_order="0" xtl="1262.75" ytl="429.48" xbr="1374.74" ybr="567.52" />
+    <box label="person" occluded="0" z_order="0" xtl="195.91" ytl="442.90" xbr="325.32" ybr="644.25" />
+    <box label="car" occluded="1" z_order="0" xtl="610.48" ytl="402.60" xbr="681.08" ybr="464.30" />
+    <box label="person" occluded="1" z_order="0" xtl="295.15" ytl="434.82" xbr="347.24" ybr="633.59" />
+    <box label="car" occluded="1" z_order="0" xtl="682.51" ytl="404.88" xbr="808.07" ybr="513.28" />
+    <box label="person" occluded="0" z_order="0" xtl="74.93" ytl="449.36" xbr="166.74" ybr="662.99" />
+    <box label="person" occluded="1" z_order="0" xtl="411.34" ytl="424.62" xbr="448.03" ybr="552.23" />
+    <box label="person" occluded="1" z_order="0" xtl="175.19" ytl="427.31" xbr="253.73" ybr="540.02" />
+    <box label="person" occluded="0" z_order="0" xtl="455.09" ytl="418.40" xbr="502.44" ybr="513.78" />
+    <box label="person" occluded="0" z_order="0" xtl="517.67" ytl="412.54" xbr="574.78" ybr="517.55" />
+    <box label="person" occluded="0" z_order="0" xtl="373.01" ytl="430.90" xbr="432.85" ybr="575.67" />
+    <box label="person" occluded="1" z_order="0" xtl="344.94" ytl="420.94" xbr="394.63" ybr="473.40" />
+    <box label="person" occluded="1" z_order="0" xtl="153.43" ytl="430.11" xbr="213.72" ybr="483.98" />
+    <box label="person" occluded="1" z_order="0" xtl="1167.46" ytl="425.91" xbr="1217.60" ybr="507.32" />
+    <box label="person" occluded="1" z_order="0" xtl="581.40" ytl="413.44" xbr="621.00" ybr="483.35" />
+    <box label="car" occluded="1" z_order="0" xtl="1292.94" ytl="406.70" xbr="1376.00" ybr="463.00" />
+    <box label="car" occluded="1" z_order="0" xtl="62.51" ytl="403.86" xbr="166.66" ybr="448.13" />
+    <box label="car" occluded="1" z_order="0" xtl="1099.37" ytl="410.09" xbr="1195.81" ybr="458.54" />
+    <box label="person" occluded="1" z_order="0" xtl="0.89" ytl="435.82" xbr="89.52" ybr="585.29" />
+    <box label="person" occluded="1" z_order="0" xtl="1253.07" ytl="415.83" xbr="1303.79" ybr="476.49" />
+    <box label="person" occluded="1" z_order="0" xtl="68.95" ytl="430.81" xbr="109.91" ybr="487.89" />
+    <box label="car" occluded="0" z_order="0" xtl="505.23" ytl="386.49" xbr="562.09" ybr="411.10" />
+    <box label="person" occluded="1" z_order="0" xtl="551.57" ytl="410.83" xbr="574.01" ybr="441.70" />
+    <box label="person" occluded="1" z_order="0" xtl="514.26" ytl="408.07" xbr="540.64" ybr="443.41" />
+    <box label="person" occluded="1" z_order="0" xtl="569.34" ytl="404.59" xbr="591.04" ybr="432.13" />
+    <box label="car" occluded="1" z_order="0" xtl="627.69" ytl="391.92" xbr="669.98" ybr="415.40" />
+    <box label="person" occluded="1" z_order="0" xtl="0.38" ytl="404.49" xbr="37.60" ybr="461.64" />
+    <box label="person" occluded="1" z_order="0" xtl="487.83" ytl="411.67" xbr="511.42" ybr="444.62" />
+    <box label="person" occluded="1" z_order="0" xtl="337.31" ytl="420.10" xbr="367.17" ybr="466.93" />
+    <box label="person" occluded="1" z_order="0" xtl="432.13" ytl="417.45" xbr="455.58" ybr="451.84" />
+    <box label="person" occluded="1" z_order="0" xtl="121.81" ytl="407.61" xbr="161.09" ybr="451.50" />
+  </image>
+  <image id="24" name="g5_05.png" width="1376" height="768">
+    <box label="bus" occluded="0" z_order="0" xtl="796.29" ytl="264.79" xbr="1132.71" ybr="506.25" />
+    <box label="person" occluded="0" z_order="0" xtl="413.22" ytl="404.24" xbr="513.98" ybr="609.26" />
+    <box label="person" occluded="1" z_order="0" xtl="615.80" ytl="395.50" xbr="709.83" ybr="589.37" />
+    <box label="person" occluded="0" z_order="0" xtl="258.03" ytl="409.09" xbr="377.45" ybr="656.16" />
+    <box label="car" occluded="1" z_order="0" xtl="650.25" ytl="369.47" xbr="737.17" ybr="459.06" />
+    <box label="person" occluded="1" z_order="0" xtl="1205.72" ytl="416.43" xbr="1247.20" ybr="555.75" />
+    <box label="person" occluded="1" z_order="0" xtl="520.95" ytl="383.73" xbr="599.07" ybr="529.04" />
+    <box label="person" occluded="1" z_order="0" xtl="201.80" ytl="391.16" xbr="244.18" ybr="542.29" />
+    <box label="person" occluded="1" z_order="0" xtl="1236.64" ytl="417.47" xbr="1277.70" ybr="563.60" />
+    <box label="person" occluded="1" z_order="0" xtl="358.76" ytl="393.97" xbr="422.13" ybr="512.93" />
+    <box label="person" occluded="0" z_order="0" xtl="86.50" ytl="430.08" xbr="177.94" ybr="669.47" />
+    <box label="person" occluded="1" z_order="0" xtl="1176.15" ytl="406.06" xbr="1222.01" ybr="546.75" />
+    <box label="person" occluded="0" z_order="0" xtl="0.00" ytl="428.00" xbr="54.63" ybr="643.29" />
+    <box label="person" occluded="1" z_order="0" xtl="167.28" ytl="396.89" xbr="223.46" ybr="534.95" />
+    <box label="car" occluded="1" z_order="0" xtl="756.91" ytl="356.71" xbr="800.50" ybr="403.15" />
+    <box label="person" occluded="1" z_order="0" xtl="1285.74" ytl="407.04" xbr="1334.48" ybr="563.98" />
+    <box label="person" occluded="1" z_order="0" xtl="1146.31" ytl="411.96" xbr="1182.58" ybr="535.48" />
+    <box label="person" occluded="1" z_order="0" xtl="1320.88" ytl="422.79" xbr="1365.71" ybr="573.27" />
+    <box label="car" occluded="1" z_order="0" xtl="463.85" ytl="366.34" xbr="546.26" ybr="421.95" />
+    <box label="car" occluded="1" z_order="0" xtl="322.53" ytl="372.71" xbr="458.15" ybr="455.37" />
+    <box label="car" occluded="1" z_order="0" xtl="741.89" ytl="351.50" xbr="779.55" ybr="385.39" />
+    <box label="person" occluded="1" z_order="0" xtl="745.63" ytl="386.43" xbr="804.49" ybr="509.99" />
+    <box label="person" occluded="1" z_order="0" xtl="1266.43" ytl="411.17" xbr="1304.38" ybr="551.89" />
+    <box label="person" occluded="1" z_order="0" xtl="1123.72" ytl="398.67" xbr="1155.13" ybr="518.33" />
+    <box label="person" occluded="1" z_order="0" xtl="500.69" ytl="381.50" xbr="545.00" ybr="428.43" />
+    <box label="car" occluded="1" z_order="0" xtl="660.52" ytl="351.63" xbr="721.55" ybr="375.39" />
+    <box label="car" occluded="0" z_order="0" xtl="554.79" ytl="350.93" xbr="609.25" ybr="381.51" />
+    <box label="person" occluded="0" z_order="0" xtl="1354.36" ytl="419.64" xbr="1375.62" ybr="585.24" />
+    <box label="person" occluded="1" z_order="0" xtl="572.07" ytl="377.16" xbr="610.50" ybr="522.86" />
+    <box label="person" occluded="1" z_order="0" xtl="746.62" ytl="386.48" xbr="803.65" ybr="446.80" />
+  </image>
+</annotations>
